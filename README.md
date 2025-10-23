@@ -1,9 +1,9 @@
-## sales_store_analysis
+# sales_store_analysis
 
 ## Store Background
 A retail store chain tracks daily sales transactions, including order details, customer info, product categories, order times, and order status. The business wants to optimize operations, improve customer experience, and increase profitability using data-driven decisions.
 
-##Problem Statement
+## Problem Statement
 
 The store doesn’t have a clear idea about :-
 
